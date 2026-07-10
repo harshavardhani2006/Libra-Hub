@@ -222,12 +222,6 @@ LibraHub implements a ₹5/day late return fine system:
 
 ---
 
-## Screenshots
-
-> Coming soon
-
----
-
 ## License
 
 MIT License — feel free to use and modify for educational purposes.
