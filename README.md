@@ -222,10 +222,4 @@ LibraHub implements a ₹5/day late return fine system:
 
 ---
 
-## License
-
-MIT License — feel free to use and modify for educational purposes.
-
----
-
 Built with React, TypeScript, Supabase, and Tailwind CSS.
