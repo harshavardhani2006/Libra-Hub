@@ -6,16 +6,16 @@ A full-stack library management system built for college environments. LibraHub 
 
 ## Live Demo
 
-> Deployed on Vercel — [librahub.vercel.app](https://librahub.vercel.app)
+> Will be available after Vercel deployment.
 
 **Demo Credentials**
 
 | Role | Email |
 |---|---|
 | Librarian (Admin) | admin@librahub.com |
-| Student | student1@gmail.com |
+| Student | *(register via the app)* |
 
-> Credentials available on request.
+> Passwords available on request.
 
 ---
 
@@ -88,7 +88,6 @@ books                 — Book catalog with inventory tracking
 borrow_requests       — Student borrow requests (pending/approved/rejected)
 borrow_transactions   — Active borrows with due dates, fine_amount, fine_paid
 reservations          — Book reservation queue with queue_position, expires_at
-renewal_requests      — (Legacy) Renewal request tracking
 reading_history       — Completed reads per student
 book_reviews          — Star ratings + written reviews
 book_likes            — Book likes per student
@@ -160,8 +159,8 @@ librahub-app/
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/librahub.git
-cd librahub/librahub-app
+git clone https://github.com/harshavardhani2006/Libra-Hub.git
+cd Libra-Hub/librahub-app
 npm install
 ```
 
