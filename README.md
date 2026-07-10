@@ -6,7 +6,7 @@ A full-stack library management system built for college environments. LibraHub 
 
 ## Live Demo
 
-> Will be available after Vercel deployment.
+👉 **[https://libra-hub-lime.vercel.app](https://libra-hub-lime.vercel.app)**
 
 **Demo Credentials**
 
