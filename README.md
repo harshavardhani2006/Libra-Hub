@@ -10,10 +10,12 @@ A full-stack library management system built for college environments. LibraHub 
 
 **Demo Credentials**
 
-| Role | Email | Password |
-|---|---|---|
-| Librarian (Admin) | admin@librahub.com | LibraHub@Admin2026 |
-| Student | student1@gmail.com | *(your test password)* |
+| Role | Email |
+|---|---|
+| Librarian (Admin) | admin@librahub.com |
+| Student | student1@gmail.com |
+
+> Credentials available on request.
 
 ---
 
